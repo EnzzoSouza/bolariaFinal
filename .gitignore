@@ -1,0 +1,18 @@
+# Compilados e pastas geradas
+target/
+bin/
+out/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Ferramentas e arquivos locais
+.github/modernize/
+*.zip
+*.log
+.DS_Store

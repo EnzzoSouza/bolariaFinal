@@ -1,0 +1,5 @@
+# Normaliza as quebras de linha (Windows/Linux) no repositório
+* text=auto
+*.java text eol=lf
+*.xml text eol=lf
+*.md text eol=lf

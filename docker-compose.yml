@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: bolaria-db
+    environment:
+      POSTGRES_DB: bolaria
+      POSTGRES_USER: bolaria
+      POSTGRES_PASSWORD: bolaria
+    ports:
+      - "5432:5432"
+    volumes:
+      - bolaria-dados:/var/lib/postgresql/data
+
+volumes:
+  bolaria-dados:
